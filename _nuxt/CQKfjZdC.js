@@ -1,0 +1,1 @@
+import{B as s,E as t,P as a,tt as r}from"./ci5gUNoE.js";import{t as o}from"./CJEvCYx8.js";s();var m=a({__name:"index",setup:s=>(s,a)=>(r(),t(o,{"is-monitor":!0}))});export{m as default};

@@ -1,0 +1,1 @@
+import{B as t,E as s,tt as o}from"./ci5gUNoE.js";import{t as r}from"./BcpOIdsw.js";import{t as a}from"./DgLP3hnZ.js";t();var e=Object.assign(a({},[["render",function(t,a){const e=r;return o(),s(e,{name:"custom:select-down",class:"text-6px"})}]]),{__name:"SuffixIcon"});export{e as t};

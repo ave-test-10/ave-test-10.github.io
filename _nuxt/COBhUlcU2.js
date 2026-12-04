@@ -1,0 +1,1 @@
+import{u as r}from"./l2A-vSMj.js";function n(n){if(null==n||""===n)return"—";const t=Number(n);return Number.isFinite(t)?0===t?"0%":r(100*t):"—"}export{n as t};
