@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{uo as t}from"./C-l-PNqL.js";function e(t){return String(t??"").trim().replace(/^@+/,"").toLowerCase()}function n(t){return e(t?.username||t?.name||t?.id)}function r(r){const s="string"==typeof r?e(r):n(r);return!!s&&(t().pumpBlackList||[]).some(t=>"call"===t.type&&t.address===s)}function s(s){const a="string"==typeof s?e(s):n(s);return!!a&&(!!r(a)||t().addPumpBlack({type:"call",address:a}))}function a(r){const s="string"==typeof r?e(r):n(r);s&&t().removePumpBlack({type:"call",address:s})}export{a,r as i,n,e as r,s as t};
