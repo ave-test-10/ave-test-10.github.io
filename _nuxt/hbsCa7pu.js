@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as r}from"./DvtiKRce.js";import{t}from"./pEvw1BrC.js";import{t as a}from"./Cku5vPyM.js";var o=Math.ceil,m=Math.max;function i(i,s,f){s=(f?t(i,s,f):void 0===s)?1:m(a(s),0);var n=null==i?0:i.length;if(!n||s<1)return[];for(var e=0,u=0,l=Array(o(n/s));e<n;)l[u++]=r(i,e,e+=s);return l}export{i as t};

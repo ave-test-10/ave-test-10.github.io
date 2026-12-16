@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,Ht as s,_t as t,wt as a}from"./C8gzw2uc.js";import{f as r}from"./DWYowlBC.js";e(),a();var o=({from:e,replacement:a,scope:o,version:i,ref:m,type:p="API"},n)=>{t(()=>s(n),s=>{s&&r(o,`[${p}] ${e} is about to be deprecated in version ${i}, please use ${a} instead.\nFor more detail, please visit: ${m}\n`)},{immediate:!0})};export{o as t};

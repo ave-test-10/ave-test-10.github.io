@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as r}from"./DdjfDQrW.js";function s({address:s,chain:a}){return s&&a?r().getRemarkByAddress({address:s,chain:a}):""}function a({address:s,chain:a}){return s&&a?r().getRemarkColorByAddress({address:s,chain:a}):""}function e({address:r,chain:s}){return a({address:r,chain:s})||"var(--remark-color)"}function d({address:s,chain:a}){return s&&a?r().getRemarkEmojiByAddress({address:s,chain:a}):""}export{e as i,a as n,d as r,s as t};

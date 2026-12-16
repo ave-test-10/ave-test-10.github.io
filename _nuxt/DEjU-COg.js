@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as n}from"./CxAQ6a-r.js";import{Ks as o,Lt as t,Us as i}from"./CcFE9hD6.js";function r(r){const e=r&&function(o){const t=n().matchTag(String(o.type));return i().isDark?o.new_icon?.deep||t?.new_icon?.deep||o.icon:o.new_icon?.light||t?.new_icon?.light||o.icon_light||t?.icon_light||o.icon}(r);return e&&"unknown"!==e?`${o().token_logo_url}address_portrait/${e}`:t}export{r as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{v as r}from"./BnGZbMWG.js";import{Nt as s,wt as o}from"./C8gzw2uc.js";o();var t=r("tokenDetailsStore",()=>({drawerVisible:s(!1),tokenInfo:s(),pairInfo:s(),user_address:s("")}));export{t};

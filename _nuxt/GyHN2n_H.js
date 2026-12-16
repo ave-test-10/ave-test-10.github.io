@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{X as n}from"./CcFE9hD6.js";function s(s){return"solana"===s||"tron"===s||"ton"===s||"sui"===s?s:"hyperliquid"===s||n(s)?"eth":null}function i(n,i){if(!i||!n?.chainFamilies)return!0;const r=s(i);return r?n.chainFamilies.includes(r):!!n.addresses?.some(n=>n?.chain===i&&n.address)}function r(n,s,r){return!!n&&!i(n,s)&&0===r}export{r as n,i as r,s as t};

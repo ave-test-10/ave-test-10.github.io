@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as r,S as t,w as n,y as s}from"./BnGu4s0I.js";function a(a,e,i){if(!r(i))return!1;var o=typeof e;return!!("number"==o?s(i)&&n(e,i.length):"string"==o&&e in i)&&t(i[e],a)}export{a as t};

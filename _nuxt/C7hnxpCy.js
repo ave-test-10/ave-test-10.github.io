@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{b as e}from"./0DWL0fJF.js";var n=(e,n)=>`${e}:${n}`.toLowerCase(),t=e("signalMutedTokens",[]);function a(e,a){if(!e||!a)return!1;const s=n(e,a);return t.value.some(e=>n(e.chain,e.address)===s)}function s(){return{list:t,mute:function(e){a(e.chain,e.address)||(t.value=[{...e,at:Date.now()},...t.value])},unmute:function(e,a){const s=n(e,a);t.value=t.value.filter(e=>n(e.chain,e.address)!==s)},isMuted:a}}export{s as n,a as t};

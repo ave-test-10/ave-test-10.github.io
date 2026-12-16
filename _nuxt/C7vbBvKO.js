@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as t}from"./BWxfq_Hp.js";import{Ns as o}from"./CcFE9hD6.js";var s=1200;function i(s){const{$api:i}=t();return i(`${o}/holdings_filter/set`,{method:"post",body:{items:s}})}function r(s){const{$api:i}=t();return i(`${o}/holdings_filter/remove`,{method:"post",body:{items:s}})}function n(s){const{$api:i}=t();return i(`${o}/holdings_filter/list`,{method:"post",body:s})}export{i,n,r,s as t};

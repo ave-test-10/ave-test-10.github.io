@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{a as t}from"./QpX9QwwR.js";import{n as a,t as e}from"./Bbiqx2xg.js";import{o}from"./BPcE58Ak.js";var r=({atEndEdge:t,atStartEdge:r,layout:s},l)=>{let n,d=0;const m=a=>a<0&&r.value||a>0&&t.value;return{hasReachedEdge:m,onWheel:t=>{e(n);let{deltaX:r,deltaY:u}=t;t.shiftKey&&0!==u&&(r=u,u=0);const f="horizontal"===s.value?r:u;m(f)||(d+=f,o()||0===f||t.preventDefault(),n=a(()=>{l(d),d=0}))}}};export{r as t};
