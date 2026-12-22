@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{v as e}from"./BKYxByf6.js";import{t}from"./Cf7EhK-6.js";var n=e(`position`,()=>{let e=t({prefix:`position`,defaultFixedWidth:300});return{...e,visible:e.visible,positionBoundingRect:e.boundingRect}});export{n as t};
