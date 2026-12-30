@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./CnyWELVQ.js";import{vn as t}from"./BE8L_o33.js";import{t as n}from"./0g-ReMi3.js";var r=e(`callFeed`,()=>{let e=n({prefix:`callFeed`,defaultFixedWidth:438}),r=t(!1);return{...e,followDot:r,visible:e.visible}});export{r as t};

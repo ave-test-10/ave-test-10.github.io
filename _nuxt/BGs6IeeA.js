@@ -1,0 +1,1 @@
+import{t as e}from"./CcngHTi2.js";import{g as t}from"./DGBK7qaB.js";import{c as n,y as r}from"./Cibx9E14.js";function i(i,a){let o=r(i);if(!o)return null;let s=e[o.skin]?.[o.mode]??e.ave?.[o.mode];return s?{auto:n(s,a),on:t(s,o.mode,a)}:null}export{i as customFixesFor};

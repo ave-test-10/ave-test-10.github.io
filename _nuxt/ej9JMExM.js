@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as e}from"./BhgFX1es.js";import{On as t,g as n,k as r,mt as i,v as a}from"./BE8L_o33.js";import{t as o}from"./KzbE7nYL.js";import{r as s}from"./DhK9WgzE.js";var c=r({__name:`[id]`,setup(r){let c=e(),l=n(()=>String(c.params.platform||``).toLowerCase()),u=n(()=>s(l.value)?String(c.params.id||``):``);return(e,n)=>(i(),a(o,{type:t(s)(t(l))?t(l):`gmgn`,hkey:t(u)},null,8,[`type`,`hkey`]))}});export{c as default};

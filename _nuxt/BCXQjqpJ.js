@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./COlcNm7a.js";import{Nr as t,t as n}from"./CjecjIdV.js";function r(t){let r=e(),i=new Set;for(let e of t){let t=String(e??``);i.has(t)||(i.add(t),n.includes(t)&&!r.matchTag(t)&&r.ensureTag(t))}}function i(e,n,r){let i=n&&r?t().getPublicPortrait(n,r)?.new_tags:void 0,a=i?.length?i:e;return Array.isArray(a)&&a.some(e=>String(e?.type)===`55`)}export{i as n,r as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=/@\[([^\]\n]{1,64})\]\([^)\s]{1,128}\)/g;function t(t){return!t||!t.includes(`@[`)?t:t.replace(e,(e,t)=>`@${t}`)}var n=e=>e===`content`||e.startsWith(`content_`);function r(e,i=0){if(!e||typeof e!=`object`||i>8)return e;if(Array.isArray(e)){for(let t of e)r(t,i+1);return e}let a=e;for(let e of Object.keys(a)){let o=a[e];typeof o==`string`?n(e)&&o.includes(`@[`)&&(a[e]=t(o)):o&&typeof o==`object`&&r(o,i+1)}return e}export{r as n,t};

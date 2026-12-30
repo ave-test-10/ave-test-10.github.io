@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=[`profit_above_500_percent`,`profit_200_500_percent`,`profit_0_200_percent`,`profit_neg50_0_percent`,`profit_neg100_neg50_percent`];e.slice(0,3);function t(e){let t=Number(e);return Number.isFinite(t)&&t>0?t:0}function n(n){return e.reduce((e,r)=>e+t(n?.[r]),0)}function r(e,t){let r=e?.[t];if(r==null||r===``)return null;let i=Number(r),a=n(e);return!Number.isFinite(i)||a===0?null:i*100/a}export{n,r as t};
